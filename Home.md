@@ -15,6 +15,12 @@ https://rainforest.arkivert.no/#kart
 ![image](https://github.com/user-attachments/assets/0fd5afda-8823-4c06-be21-5a994c67c663)
 
 
+https://aibolem.github.io/three.js/examples/webgl_panorama_equirectangular.html
+
+![image](https://github.com/user-attachments/assets/42200c34-a163-4bf5-9387-bc6cb1ed91c4)
+
+
+
 
 
 
