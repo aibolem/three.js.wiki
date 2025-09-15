@@ -1,5 +1,10 @@
 # [Welcome to the three.js wiki!](https://github.com/aibolem/three.js/wiki/)
 
+https://aibolem.github.io/three.js/examples/css3d_periodictable.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/507c95db-a999-462a-b7bd-1de4857fc24d" />
+
+
 https://aibolem.github.io/three.js/examples/#webgl_animation_skinning_blending
 
 ![image](https://github.com/user-attachments/assets/68518afe-0c9e-4046-9ca2-2a11f069a738)
