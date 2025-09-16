@@ -61,6 +61,10 @@ Hur man implementerar skript Skript möjliggör implementering av dynamisk logik
 
 Руководство редактора
 
+https://aibolem.github.io/three.js/manual/ru/tips.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/d05093cb-6f75-4dce-a6f0-ca389d4828a1" />
+
 
 Как реализовать скрипты 
 
