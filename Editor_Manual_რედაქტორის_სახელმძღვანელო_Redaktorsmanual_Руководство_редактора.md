@@ -2,18 +2,6 @@
 
 linked: https://github.com/mrdoob/three.js/wiki/Editor-Manual
 
-first I put maschine manual language, to find easy! 
-
-next are "högbærgs [hagel](https://sv.wikipedia.org/wiki/Hagel) schtudierungs 🅱institutet SETKWA 뗴ㅉㅎ სეტჸვა ძhohიунДЗЭЙ ტიuლიბაში" ტოლიბაში=თამადა ㄹᵉ🌷ㅊ тЮЛიвАшㅎ ㅌ² განმარტება შემდგომში. 
-
-ÅNgSTRÖMm'ㄷsㅌVERIge (SVERIgE's "ㄷSFERIgE" svenska) ÅიRöRA BørjÅLJUS  eller Aurora Borjomis (bonjovus) , det samma Aurora BÅrgaljus ... 
-
-ჼвРАДугი норс Physic Chemie ЛомоноСов МенДеЛёв (g'LoMohocoB or LOMONOSOV MENDELEEV) Pycckuü Русский ... ₽_RussiÅH
-
- 
-
-해² ношДвÅ
-
 
 ```
 first I put maschine manual language, to find easy! 
