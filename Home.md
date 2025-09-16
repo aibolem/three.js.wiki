@@ -14,6 +14,22 @@ https://aibolem.github.io/three.js/
 
 ![image](https://github.com/user-attachments/assets/c0a9b271-294a-44d8-a8eb-9a7507860a95)
 
+https://aibolem.github.io/three.js/manual/examples/index.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/cb10a49f-a2bf-4505-aeee-05d10e165cbb" />
+
+https://aibolem.github.io/three.js/manual/examples/background.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/c5a4db6c-ca8d-4c32-b339-7f4de2fb0a69" />
+
+https://aibolem.github.io/three.js/manual/examples/shadows-directional-light.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f6cd2810-997b-4481-98f3-04d767fea598" />
+
+20250916
+___
+___
+
 
 https://rainforest.arkivert.no/#kart
 
