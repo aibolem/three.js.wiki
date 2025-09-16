@@ -26,6 +26,13 @@ https://aibolem.github.io/three.js/manual/examples/shadows-directional-light.htm
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f6cd2810-997b-4481-98f3-04d767fea598" />
 
+About:
+
+https://aibolem.github.io/three.js/editor/index.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/1c3e980b-5810-4d55-b204-4627ac869014" />
+
+
 20250916
 ___
 ___
