@@ -26,7 +26,7 @@ https://aibolem.github.io/three.js/manual/examples/shadows-directional-light.htm
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f6cd2810-997b-4481-98f3-04d767fea598" />
 
-About:
+[About:](https://github.com/aibolem/three.js/wiki/Editor_Manual_რედაქტორის_სახელმძღვანელო_Redaktorsmanual_uРководство_редактора)
 
 https://aibolem.github.io/three.js/editor/index.html
 
