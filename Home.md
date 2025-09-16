@@ -26,7 +26,7 @@ https://aibolem.github.io/three.js/examples/webgl_panorama_equirectangular.html
 
 
 
-
+https://aibolem.github.io/three.js/docs/examples/en/geometries/ConvexGeometry.html
 
 
 
