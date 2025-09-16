@@ -8,7 +8,9 @@ first I put maschine manual language, to find easy!
 
 next are "högbærgs [hagel](https://sv.wikipedia.org/wiki/Hagel) schtudierungs 🅱institutet SETKWA 뗴ㅉㅎ სეტჸვა ძhohიунДЗЭЙ ტიuლიბაში" ტოლიბაში=თამადა ㄹᵉ🌷ㅊ тЮЛიвАшㅎ ㅌ² განმარტება შემდგომში. 
 
-ÅNgSTRÖMm'ㄷsㅌVERIge (SVERIgE's "ㄷSFERIgE" svenska) ÅიRöRA BørjÅLJUS  eller Aurora Borjomis (bonjovus) , det samma Aurora BÅrgaljus ... 
+ÅNgSTRÖMm'ㄷsㅌVERIge (SVERIgE's "ㄷSFERIgE" svenska) ÅიRöRA BørjÅLJUS  eller Aurora Borjomis (bonjovus) , det samma Aurora BÅrgaljus ... BÅgljus = 
+
+ВогЛюсь, дуговой свет 🌈 
 
 ჼвРАДугი норс Physic Chemie ЛомоноСов МенДеЛёв (g'LoMohocoB or LOMONOSOV MENDELEEV) Pycckuü Русский ... ₽_RussiÅH
 
