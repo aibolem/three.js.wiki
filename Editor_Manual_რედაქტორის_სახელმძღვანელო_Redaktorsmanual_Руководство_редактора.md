@@ -1,0 +1,46 @@
+Editor Manual
+
+How to implement scripts Scripts enable the implementation of dynamic logic in editor-based applications. For each 3D object in the scene graph, it is possible to add one or more scripts. Lifecycle methods Each script can implement the following lifecycle methods: update(): Executed right before a frame is going to be rendered. Its primary purpose is to update the state of the 3D object which owns the script. The method has an event parameter which holds a time and delta property. time represents the elapsed time in milliseconds and delta represents the time between two frames in milliseconds. init(): Executed once after the application has been loaded. start(): Executed once when the application is ready to start rendering. stop(): Executed once when the application is stopped. Events It is also possible to implement event listeners for selected browser events. The following events are supported by the editor: keydown keyup pointerdown pointerup pointermove Script variables Certain application components are accessible in the scope of scripts as variables: player: A reference to the application player (a wrapper component which executes the editor application). renderer: A reference to the renderer. scene: A reference to the scene graph. camera: A reference to the application's camera. Miscellaneous Code outside of lifecycle and event listeners is immediately executed when the script is loaded. The this reference can be used to refer to the 3D object which owns the script.
+
+რედაქტორის სახელმძღვანელო
+
+როგორ განვახორციელოთ სკრიპტები
+სკრიპტები რედაქტორზე დაფუძნებულ აპლიკაციებში დინამიური ლოგიკის დანერგვის საშუალებას იძლევა. სცენის გრაფიკში თითოეული 3D ობიექტისთვის შესაძლებელია ერთი ან მეტი სკრიპტის დამატება.
+
+სასიცოცხლო ციკლის მეთოდები
+თითოეულ სკრიპტს შეუძლია შემდეგი სასიცოცხლო ციკლის მეთოდების განხორციელება:
+
+update(): სრულდება ფრეიმის რენდერირებამდე. მისი ძირითადი მიზანია სკრიპტის მფლობელი 3D ობიექტის მდგომარეობის განახლება. მეთოდს აქვს eventპარამეტრი, რომელიც შეიცავს timeდა deltaთვისებას. timeწარმოადგენს გასულ დროს მილიწამებში და deltaწარმოადგენს ორ ფრეიმს შორის დროს მილიწამებში.
+init(): შესრულდება ერთხელ აპლიკაციის ჩატვირთვის შემდეგ.
+start(): სრულდება ერთხელ, როდესაც აპლიკაცია მზადაა რენდერინგის დასაწყებად.
+stop(): სრულდება ერთხელ, როდესაც აპლიკაცია შეჩერებულია.
+ღონისძიებები
+ასევე შესაძლებელია ბრაუზერის არჩეული მოვლენებისთვის მოვლენების მსმენელების დანერგვა. რედაქტორი მხარს უჭერს შემდეგ მოვლენებს:
+
+keydown
+keyup
+pointerdown
+pointerup
+pointermove
+სკრიპტის ცვლადები
+გარკვეული აპლიკაციის კომპონენტები სკრიპტების ფარგლებში ხელმისაწვდომია ცვლადების სახით:
+
+player: მითითება აპლიკაციის პლეერზე (შემაფუებელი კომპონენტი, რომელიც ასრულებს რედაქტორის აპლიკაციას).
+renderer: რენდერერზე მითითება.
+scene: სცენის გრაფიკზე მითითება.
+camera: აპლიკაციის კამერაზე მითითება.
+სხვადასხვა
+სასიცოცხლო ციკლისა და მოვლენების მსმენელების გარეთ არსებული კოდი დაუყოვნებლივ სრულდება სკრიპტის ჩატვირთვისას.
+მითითების thisგამოყენება შესაძლებელია სკრიპტის მფლობელი 3D ობიექტის მითითებისთვის.
+
+
+Redaktörsmanual  
+
+Hur man implementerar skript Skript möjliggör implementering av dynamisk logik i editorbaserade applikationer. För varje 3D-objekt i scengrafen är det möjligt att lägga till ett eller flera skript. Livscykelmetoder Varje skript kan implementera följande livscykelmetoder: update(): Exekveras precis innan en bildruta ska renderas. Dess primära syfte är att uppdatera tillståndet för det 3D-objekt som äger skriptet. Metoden har en eventparameter som innehåller en timeand- deltaegenskap. timerepresenterar den förflutna tiden i millisekunder och deltarepresenterar tiden mellan två bildrutor i millisekunder. init()Körs en gång efter att applikationen har laddats. start()Körs en gång när applikationen är redo att börja rendera. stop()Körs en gång när applikationen stoppas. Händelser Det är också möjligt att implementera händelselyssnare för utvalda webbläsarhändelser. Följande händelser stöds av redigeraren: keydown keyup pointerdown pointerup pointermove Skriptvariabler Vissa applikationskomponenter är tillgängliga inom skriptens omfattning som variabler: playerEn referens till applikationsspelaren (en wrapper-komponent som kör redigeringsprogrammet). rendererEn referens till renderaren. sceneEn referens till scengrafen. cameraEn referens till applikationens kamera. Diverse Kod utanför livscykel- och händelselyssnare körs omedelbart när skriptet laddas. Referensen thiskan användas för att referera till det 3D-objekt som äger skriptet.
+
+Руководство редактора
+
+
+Как реализовать скрипты 
+
+Скрипты позволяют реализовать динамическую логику в приложениях, работающих на основе редактора. Для каждого 3D-объекта в графе сцены можно добавить один или несколько скриптов. Методы жизненного цикла Каждый скрипт может реализовывать следующие методы жизненного цикла: update(): выполняется непосредственно перед рендерингом кадра. Его основная цель — обновить состояние 3D-объекта, которому принадлежит скрипт. Метод имеет eventпараметр, содержащий свойство timeи delta. timeпредставляет прошедшее время в миллисекундах, а deltaпредставляет время между двумя кадрами в миллисекундах. init(): Выполняется один раз после загрузки приложения. start(): Выполняется один раз, когда приложение готово начать рендеринг. stop(): Выполняется один раз при остановке приложения. События Также можно реализовать прослушиватели событий для выбранных событий браузера. Редактор поддерживает следующие события: keydown keyup pointerdown pointerup pointermove Переменные скрипта Некоторые компоненты приложения доступны в скриптах как переменные: player: Ссылка на проигрыватель приложения (компонент-оболочка, который выполняет приложение-редактор). renderer: Ссылка на рендерер. scene: Ссылка на граф сцены. camera: Ссылка на камеру приложения. Разнообразный Код вне жизненного цикла и прослушивателей событий выполняется немедленно при загрузке скрипта. Ссылку thisможно использовать для ссылки на 3D-объект, которому принадлежит скрипт.
