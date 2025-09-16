@@ -75,3 +75,12 @@ https://aibolem.github.io/three.js/manual/ru/tips.html
 https://aibolem.github.io/three.js/editor/index.html
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/1c3e980b-5810-4d55-b204-4627ac869014" />
+
+https://aibolem.github.io/three.js/manual/examples/examples/index.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/fcb66215-ee04-4b6d-afda-9310b4a7689b" />
+
+https://aibolem.github.io/three.js/manual/examples/3dlut-base-cube-maker.html
+
+<img width="1024" height="32" alt="identity-lut-s32" src="https://github.com/user-attachments/assets/33a1b299-2307-4e12-9416-aaecdaaed202" />
+
