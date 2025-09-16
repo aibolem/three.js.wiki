@@ -91,5 +91,5 @@ https://aibolem.github.io/three.js/manual/examples/3dlut-base-cube-maker.html
 
 https://aibolem.github.io/three.js/manual/examples/cameras-z-fighting.html
 
-https://aibolem.github.io/three.js/manual/examples/cameras-z-fighting.html
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/972ebf78-0d36-43ad-bae1-31b19b34600a" />
 
