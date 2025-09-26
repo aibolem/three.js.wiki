@@ -60,3 +60,82 @@ https://aibolem.github.io/three.js/docs/examples/en/geometries/ConvexGeometry.ht
 
 [How do I convert the model’s 3d local coordinates to global and then to screen coordinates for the 2d div. #17996
 ](https://github.com/mrdoob/three.js/issues/17996)https://github.com/mrdoob/three.js/issues/17996
+
+
+
+
+___
+___
+
+
+
+https://aibolem.github.io/three.js/docs/scenes/material-browser.html
+
+<img width="1344" height="599" alt="image" src="https://github.com/user-attachments/assets/5669e533-c7e0-4427-a0dc-fd85db47c03b" />
+
+https://aibolem.github.io/three.js/docs/scenes/ccdiksolver-browser.html
+
+<img width="1364" height="599" alt="image" src="https://github.com/user-attachments/assets/7d168d88-85f2-4be6-9335-43f343892283" />
+
+https://aibolem.github.io/three.js/docs/scenes/bones-browser.html
+
+<img width="1348" height="587" alt="image" src="https://github.com/user-attachments/assets/7cad9a85-3d35-47d3-a842-59fef55d76ac" />
+
+https://aibolem.github.io/three.js/docs/scenes/geometry-browser.html
+
+<img width="1365" height="597" alt="image" src="https://github.com/user-attachments/assets/8de7d622-6c34-41ad-a2ee-6786f780e850" />
+
+in code loaded possibilitys:
+
+```
+		<script type="module">
+			import {
+				BoxGeometry,
+				BufferGeometry,
+				CapsuleGeometry,
+				CircleGeometry,
+				Color,
+				ConeGeometry,
+				Curve,
+				CylinderGeometry,
+				DodecahedronGeometry,
+				DoubleSide,
+				ExtrudeGeometry,
+				Float32BufferAttribute,
+				Group,
+				IcosahedronGeometry,
+				LatheGeometry,
+				LineSegments,
+				LineBasicMaterial,
+				Mesh,
+				MeshPhongMaterial,
+				OctahedronGeometry,
+				PerspectiveCamera,
+				PlaneGeometry,
+				PointLight,
+				RingGeometry,
+				Scene,
+				Shape,
+				ShapeGeometry,
+				SphereGeometry,
+				TetrahedronGeometry,
+				TorusGeometry,
+				TorusKnotGeometry,
+				TubeGeometry,
+				Vector2,
+				Vector3,
+				WireframeGeometry,
+				WebGLRenderer
+			} from 'three';
+
+```
+
+ex.:  https://aibolem.github.io/three.js/docs/scenes/geometry-browser.html#TetrahedronGeometry
+
+first arrival:
+
+<img width="1362" height="598" alt="image" src="https://github.com/user-attachments/assets/1ac13bf9-e0f5-43b1-8045-2c786d3f5792" />
+
+moderated views:
+
+<img width="1362" height="596" alt="image" src="https://github.com/user-attachments/assets/65b52524-e4b7-4d51-82a1-7cf274dee293" />
