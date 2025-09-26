@@ -139,3 +139,22 @@ first arrival:
 moderated views:
 
 <img width="1362" height="596" alt="image" src="https://github.com/user-attachments/assets/65b52524-e4b7-4d51-82a1-7cf274dee293" />
+
+
+___
+___
+
+https://aibolem.github.io/three.js/docs/#api/en/geometries/OctahedronGeometry
+
+<img width="1339" height="595" alt="image" src="https://github.com/user-attachments/assets/208268b8-4ca6-4798-9e56-41c45f30194d" />
+
+
+different geometrys:
+
+https://aibolem.github.io/three.js/docs/#api/en/geometries/BoxGeometry
+
+editor:  https://aibolem.github.io/three.js/editor/index.html
+
+<img width="1346" height="596" alt="image" src="https://github.com/user-attachments/assets/8c606f00-ec73-457b-b1a1-b2c64725e13a" />
+
+
