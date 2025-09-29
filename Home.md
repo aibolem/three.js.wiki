@@ -168,4 +168,22 @@ editor:  https://aibolem.github.io/three.js/editor/index.html
 
 <img width="1346" height="596" alt="image" src="https://github.com/user-attachments/assets/8c606f00-ec73-457b-b1a1-b2c64725e13a" />
 
+https://aibolem.github.io/three.js/manual/examples/load-gltf-animated-cars.html
+
+<img width="1358" height="591" alt="image" src="https://github.com/user-attachments/assets/8a9de9d2-5f5f-4241-bb73-2b37a1143a65" />
+
+https://aibolem.github.io/three.js/manual/examples/scenegraph-tank.html
+
+<img width="1362" height="594" alt="image" src="https://github.com/user-attachments/assets/1d1631b6-cc67-474b-b83e-62cee26d053e" />
+
+https://aibolem.github.io/three.js/manual/examples/shadows-spot-light-with-camera-gui.html
+
+<img width="1365" height="597" alt="image" src="https://github.com/user-attachments/assets/ae6faafd-5c4c-4734-882a-566f6ab57b1e" />
+
+https://aibolem.github.io/three.js/manual/examples/picking-raycaster-complex-geo.html
+
+<img width="1365" height="603" alt="image" src="https://github.com/user-attachments/assets/dce58a24-e256-4a9c-88c2-ce609111ecb3" />
+
+https://aibolem.github.io/three.js/manual/examples/picking-gpu.html
+
 
