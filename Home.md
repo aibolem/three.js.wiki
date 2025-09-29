@@ -186,4 +186,46 @@ https://aibolem.github.io/three.js/manual/examples/picking-raycaster-complex-geo
 
 https://aibolem.github.io/three.js/manual/examples/picking-gpu.html
 
+<img width="1365" height="597" alt="image" src="https://github.com/user-attachments/assets/5f75ae3e-45fe-41cb-8b3d-eef92dcd84e8" />
+
+
+https://aibolem.github.io/three.js/manual/examples/lots-of-objects-multiple-data-sets.html
+
+<img width="1365" height="581" alt="image" src="https://github.com/user-attachments/assets/1a349caa-3496-41bb-b6c1-e99451c9f6ac" />
+
+<img width="1224" height="106" alt="image" src="https://github.com/user-attachments/assets/48a29804-92d6-4b85-a659-6a29c2be19a4" />
+
+where data files used:
+
+https://github.com/search?q=repo%3Aaibolem%2Fthree.js%20resources%2Fdata%2Fgpw%2Fgpw_v4_basic_demographic_characteristics_rev10_a000_014mt_2010_cntm_1_deg.asc&type=code
+
+<img width="1340" height="600" alt="image" src="https://github.com/user-attachments/assets/cd2c8d92-892e-4a62-809d-54afb133ccba" />
+
+
+
+https://aibolem.github.io/three.js/manual/ru/optimize-lots-of-objects.html
+
+<img width="1341" height="763" alt="image" src="https://github.com/user-attachments/assets/b056539c-92be-45f8-8b53-3a2127887ea6" />
+
+
+https://github.com/aibolem/three.js/blob/gh-pages/manual/examples/resources/data/gpw/gpw_v4_basic_demographic_characteristics_rev10_a000_014bt_2010_cntm_1_deg.asc
+
+https://aibolem.github.io/three.js/manual/examples/background-v01.html
+
+<img width="1359" height="585" alt="image" src="https://github.com/user-attachments/assets/0e38f28c-c437-4c63-8bd9-638c76d033d7" />
+
+https://aibolem.github.io/three.js/manual/examples/canvas-textured-cube.html
+
+<img width="519" height="342" alt="image" src="https://github.com/user-attachments/assets/cc9571d9-5491-4a35-89c6-3476d7f11b99" />
+
+https://aibolem.github.io/three.js/manual/examples/canvas-random-dots.html
+
+<img width="292" height="283" alt="image" src="https://github.com/user-attachments/assets/cec47f6a-2603-417c-a473-c77ff31e1ac4" />
+
+
+https://aibolem.github.io/three.js/manual/examples/canvas-textured-cube-qix.html
+
+<img width="527" height="424" alt="image" src="https://github.com/user-attachments/assets/81ad205e-00fc-422c-95a0-62eb8b89328a" />
+
+
 
