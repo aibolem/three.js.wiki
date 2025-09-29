@@ -10,6 +10,17 @@ https://aibolem.github.io/three.js/examples/#webgl_animation_skinning_blending
 ![image](https://github.com/user-attachments/assets/68518afe-0c9e-4046-9ca2-2a11f069a738)
 
 
+https://aibolem.github.io/three.js/manual/examples/lots-of-objects-animated.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/f2b69364-7978-438c-89c5-7d2a68338bf1" />
+
+https://aibolem.github.io/three.js/examples/#webgl_materials_physical_reflectivity
+
+<img width="1362" height="599" alt="image" src="https://github.com/user-attachments/assets/bf5f3270-b171-4940-b0d2-1c5354a33827" />
+
+
+
+
 https://aibolem.github.io/three.js/
 
 ![image](https://github.com/user-attachments/assets/c0a9b271-294a-44d8-a8eb-9a7507860a95)
