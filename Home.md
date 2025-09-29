@@ -228,4 +228,8 @@ https://aibolem.github.io/three.js/manual/examples/canvas-textured-cube-qix.html
 <img width="527" height="424" alt="image" src="https://github.com/user-attachments/assets/81ad205e-00fc-422c-95a0-62eb8b89328a" />
 
 
+https://aibolem.github.io/three.js/examples/webgl_lines_fat_wireframe.html
+
+<img width="1365" height="600" alt="image" src="https://github.com/user-attachments/assets/0e79bf13-c11e-475d-9603-35dc7a560fae" />
+
 
