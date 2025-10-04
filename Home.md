@@ -241,4 +241,71 @@ https://aibolem.github.io/three.js/examples/webgl_lines_fat_wireframe.html
 
 <img width="1365" height="601" alt="image" src="https://github.com/user-attachments/assets/5f85789b-a4b8-4b84-9ad9-537678ddd4dd" />
 
+https://aibolem.github.io/three.js/examples/#webgl_loader_pdb
 
+<img width="1361" height="601" alt="image" src="https://github.com/user-attachments/assets/a08a63b5-c5f8-4952-b5e8-8ac5e9e575dd" />
+
+https://aibolem.github.io/three.js/examples/#webgl_loader_texture_dds
+
+<img width="1365" height="604" alt="image" src="https://github.com/user-attachments/assets/f8312455-5827-4b67-a089-4f0f16431435" />
+
+
+https://aibolem.github.io/three.js/examples/#webgl_loader_vrml
+
+<img width="1355" height="592" alt="image" src="https://github.com/user-attachments/assets/64b01e34-e996-47ba-bb34-ef6cf387cf4a" />
+
+
+https://aibolem.github.io/three.js/examples/#webgl_lod
+
+<img width="1357" height="594" alt="image" src="https://github.com/user-attachments/assets/a8354d50-1ccd-4691-94a1-be66e89800f4" />
+
+CARITALY  "CAPITALY"
+
+https://aibolem.github.io/three.js/examples/#webgl_materials_car
+
+<img width="1355" height="595" alt="image" src="https://github.com/user-attachments/assets/3497c8ff-15e0-40be-ba76-48efd6911971" />
+
+<img width="1353" height="702" alt="image" src="https://github.com/user-attachments/assets/7a513910-d9dc-41d6-b0ef-4e70a38db191" />
+
+https://aibolem.github.io/three.js/examples/#webgl_materials_normalmap_object_space
+
+<img width="1362" height="594" alt="image" src="https://github.com/user-attachments/assets/9ec82d7a-0e8a-4063-8a3a-a57529763a57" />
+
+https://aibolem.github.io/three.js/examples/#webgl_materials_texture_rotation
+
+<img width="1354" height="584" alt="image" src="https://github.com/user-attachments/assets/b54140cc-11ac-459c-b47c-8911005d1552" />
+
+https://aibolem.github.io/three.js/examples/#webgl_materials_variations_basic
+
+<img width="1356" height="583" alt="image" src="https://github.com/user-attachments/assets/ec3145cf-c3ac-4e25-9177-852827387e85" />
+
+
+https://aibolem.github.io/three.js/examples/#webgl_materials_video
+
+<img width="1356" height="594" alt="image" src="https://github.com/user-attachments/assets/5343256d-5746-4b7f-a7a9-b23f6e86d685" />
+
+
+https://aibolem.github.io/three.js/examples/#webgl_materials_video_webcam
+
+<img width="1362" height="594" alt="image" src="https://github.com/user-attachments/assets/e6f06fcd-11dc-42b0-b000-bc030e53b28b" />
+
+
+https://aibolem.github.io/three.js/examples/#webgl_materials_wireframe
+
+<img width="1360" height="602" alt="image" src="https://github.com/user-attachments/assets/9abd0944-4295-4130-bc1b-56f9d62631f2" />
+
+https://aibolem.github.io/three.js/examples/#webgl_modifier_curve_instanced
+
+<img width="1345" height="585" alt="image" src="https://github.com/user-attachments/assets/5bc3337d-6966-429b-8372-0af02bd116c7" />
+
+https://aibolem.github.io/three.js/examples/#webgl_points_dynamic
+
+<img width="1355" height="590" alt="image" src="https://github.com/user-attachments/assets/8c70b1f0-5480-45f5-acab-f69537e33912" />
+
+https://aibolem.github.io/three.js/examples/#webgl_video_panorama_equirectangular
+
+<img width="1359" height="608" alt="image" src="https://github.com/user-attachments/assets/1eae6fe4-d794-4c0b-9847-7e0e5f01a36c" />
+
+https://aibolem.github.io/three.js/examples/#webgl_postprocessing_sao
+
+<img width="1361" height="593" alt="image" src="https://github.com/user-attachments/assets/5504ba79-e2ca-40c3-8886-af37ee878279" />
