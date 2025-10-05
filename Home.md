@@ -309,3 +309,10 @@ https://aibolem.github.io/three.js/examples/#webgl_video_panorama_equirectangula
 https://aibolem.github.io/three.js/examples/#webgl_postprocessing_sao
 
 <img width="1361" height="593" alt="image" src="https://github.com/user-attachments/assets/5504ba79-e2ca-40c3-8886-af37ee878279" />
+
+https://aibolem.github.io/three.js/examples/webgl_postprocessing_unreal_bloom.html
+
+<img width="1364" height="715" alt="image" src="https://github.com/user-attachments/assets/90535f46-186d-4c54-b11b-ce63f5ac4307" />
+
+
+
